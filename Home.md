@@ -8,7 +8,7 @@ Arduino é uma pequena placa de microcontrolador que contém um conector USB que
 
 ## Programar o Arduino ##
 
-Programar o Arduino é fazer com que ele execute as tarefas que você deseja. Para programar o Arduino nós utilizamos a IDE da propria plataforma que pode ser gratuitamente baixada através do [link](https://www.arduino.cc/en/Main/Software). Os programas para Arduino são chamados de **sketches**.
+Os programas para Arduino são chamados de **sketches**. Programar o Arduino é fazer com que ele execute as tarefas que você deseja. Para programar o Arduino nós utilizamos a IDE da própria plataforma que pode ser gratuitamente baixada através do [link](https://www.arduino.cc/en/Main/Software). 
 
 
 
