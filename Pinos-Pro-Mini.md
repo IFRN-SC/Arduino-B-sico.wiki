@@ -4,10 +4,10 @@ Sensor de Cores
 | ------------- | ------------- | -------------             |
 | GND           | GND           | S0                        |
 | VCC           | VCC           | S1
-| 11            | A5            | S2
-| 12            | A6            | S3
+| 11            | A2            | S2
+| 12            | A4            | S3
 | VCC           | VCC           | LED
-| 10            | A7            | OUT
+| 10            | A5            | OUT
 
 Refletância
 
