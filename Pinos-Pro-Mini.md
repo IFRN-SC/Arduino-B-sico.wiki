@@ -1,6 +1,6 @@
 Sensor de Cores
 
-| Esq           | Dir           | Comportamento dos motores |
+| Esq           | Dir           | Pinos                     |
 | ------------- | ------------- | -------------             |
 | GND           | GND           | S0                        |
 | VCC           | VCC           | S1
