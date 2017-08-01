@@ -8,3 +8,10 @@ Sensor de Cores
 | 12            | A6            | S3
 | VCC           | VCC           | LED
 | 10            | A7            | OUT
+
+Refletância
+
+| Esq           | Dir           | Pinos                     |
+| ------------- | ------------- | -------------             |
+| -             | -             | T+                        |
+| A0            | A1            | T-
